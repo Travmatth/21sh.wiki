@@ -1,0 +1,1 @@
+Process words as they’re typed - linked list of structures, each detailing offsets in char string. Ea h struct documents one words x/y coords, containing total area of segment, beginning/end of word, beginning/ end marker if circularly linked, next struct. If window is resized, process string again with new size, diff line width creates diff series to structs. 
